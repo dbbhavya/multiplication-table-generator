@@ -14,6 +14,9 @@ Multiplication Table Generator is a simple Python program that generates the mul
 - Rejects zero and negative ending multipliers.
 - Generates multiplication tables for a range of numbers.
 - Allows users to choose the starting and ending numbers.
+- Allows repeated table generation.
+- Provides an option to exit the program.
+- Accepts yes/no responses regardless of letter case.
 
 ## Technologies Used
 - Python 3
@@ -31,6 +34,9 @@ Multiplication Table Generator is a simple Python program that generates the mul
 - Input validation
 - Nested for loops
 - Range function
+- Nested while loops
+- String methods: strip() and lower()
+- Program control using break
 ## How to Run
 1. Download or clone this repository.
 2. Open the project folder in VS Code.
